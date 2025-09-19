@@ -1,21 +1,21 @@
 # Configuration du serveur WordPress
-Section rédigée sur base de la [demande #: Création du serveur WordPress](https://github.com/AntCam10/PRO_exemple_dewdyl95/issues/19)  
+Section rédigée sur base de la [demande #: Création du serveur WordPress](https://github.com/AntCam10/pro_antcam10/issues/19)  
 Conformément au cahier des charges Spécifications techniques | Nom de domaine et hébergement 
 # Création des utilisateurs
-Section rédigée sur base de la [demande #: Création des utilisateurs](https://github.com/AntCam10/PRO_exemple_dewdyl95/issues/20)  
+Section rédigée sur base de la [demande #: Création des utilisateurs](https://github.com/AntCam10/pro_antcam10/issues/20)  
 Conformément au cahier des charges Spécifications techniques | Sécurité 
 # Configuration des pages
 ## Configuration Page Accueil
-Section rédigée sur base de la [demande #: Création de la page Accueil](https://github.com/AntCam10/PRO_exemple_dewdyl95/issues/21)  et [demande #31: Optimisation SEO](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/31)  
+Section rédigée sur base de la [demande #: Création de la page Accueil](https://github.com/AntCam10/pro_antcam10/issues/21)  et [demande #31: Optimisation SEO](https://github.com/AntCam10/pro_antcam10/issues/31)  
 Conformément au cahier des charges Contenu Page Accueil 
 ## Configuration Page Restaurant
-Section rédigée sur base de la [demande #: Création de la page Restaurant](https://github.com/AntCam10/PRO_exemple_dewdyl95/issues/22) et [demande #31: Optimisation SEO](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/31)  
+Section rédigée sur base de la [demande #: Création de la page Restaurant](https://github.com/AntCam10/pro_antcam10/issues/22) et [demande #31: Optimisation SEO](https://github.com/AntCam10/pro_antcam10/issues/31)  
 Conformément au cahier des charges Contenu Page Restaurant 
 ## Configuration Page Menu
-Section rédigée sur base de la [demande #: Création de la page Menu](https://github.com/AntCam10/PRO_exemple_dewdyl95/issues/23) et [demande #31: Optimisation SEO](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/31)  
+Section rédigée sur base de la [demande #: Création de la page Menu](https://github.com/AntCam10/pro_antcam10/issues/23) et [demande #31: Optimisation SEO](https://github.com/AntCam10/pro_antcam10/issues/31)  
 Conformément au cahier des charges Contenu Page Menu 
 ## Configuration Page Actualités
-Section rédigée sur base de la [demande #24: Création de la page Actualité](https://github.com/AntCam10/PRO_exemple_dewdyl95/issues/24) et [demande #31: Optimisation SEO](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/31)  
+Section rédigée sur base de la [demande #24: Création de la page Actualité](https://github.com/AntCam10/pro_antcam10/issues/24) et [demande #31: Optimisation SEO](https://github.com/AntCam10/pro_antcam10/issues/31)  
 Conformément au cahier des charges Contenu Page Actualités 
 ## Configuration Page Recettes
 Section rédigée sur base de la [demande #25: Création de la page Recettes](https://github.com/AntCam10/pro_antcam10/issues/25) et [demande #31: Optimisation SEO](https://github.com/AntCam10/pro_antcam10/issues/31)  
@@ -28,7 +28,7 @@ Conformément au cahier des charges Contenu Page Contact
 Section rédigée sur base de la [demande #27: Création d'un article-type de Recette](https://github.com/AntCam10/pro_antcam10/issues/27), [demande #29: Encodage des articles Recette et Actualité](https://github.com/AntCam10/pro_antcam10/issues/29) et [demande #31: Optimisation SEO](https://github.com/AntCam10/pro_antcam10/issues/31)  
 Conformément au cahier des charges PRO 1 - Contenu des recettes 
 ## Configuration des Articles Actualités
-Section rédigée sur base de la [demande #28: Création d'un article-type d'Actualité](https://github.com/AntCam10/pro_antcam10/issues/28), [demande #29: Encodage des articles Recette et Actualité](https://github.com/dewdyl95/pro_antcam10/issues/29) et [demande #31: Optimisation SEO](https://github.com/AntCam10/pro_antcam10/issues/31)  
+Section rédigée sur base de la [demande #28: Création d'un article-type d'Actualité](https://github.com/AntCam10/pro_antcam10/issues/28), [demande #29: Encodage des articles Recette et Actualité](https://github.com/AntCam10/pro_antcam10/issues/29) et [demande #31: Optimisation SEO](https://github.com/AntCam10/pro_antcam10/issues/31)  
 Conformément au cahier des charges PRO 1 - Contenu des actualités 
 # Internationalisation
 Section rédigée sur base de la [demande #30: Internationalisation](https://github.com/AntCam10/pro_antcam10/issues/30)  
