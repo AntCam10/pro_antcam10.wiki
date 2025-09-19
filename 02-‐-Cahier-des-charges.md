@@ -17,7 +17,7 @@ Section rédigée sur base de la [demande #12: Rédac. CDC Spécifications fonct
 Section rédigée sur base de la [demande #13: Rédac. CDC Spécifications techniques](https://github.com/AntCam10/pro_antam10/issues/13)
 	
 # Budget
-Section rédigée sur base de la [demande #14: Rédac. CDC Budget](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/14)
+Section rédigée sur base de la [demande #14: Rédac. CDC Budget](https://github.com/AntCam10/pro_antam10/issues/14)
 
 	
 # Budget
